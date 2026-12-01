@@ -18,7 +18,7 @@ Data Scientist and AI Engineer focused on developing scalable machine learning s
 
 # Technical Stack
 
-## Languages & Core
+## Programming Languages
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,r,mysql" />
@@ -32,7 +32,7 @@ Data Scientist and AI Engineer focused on developing scalable machine learning s
 
 ---
 
-## Data Science & Analytics
+## Tools and Libraries
 
 <p align="left">
   <img 
