@@ -18,7 +18,7 @@ Data Scientist and AI Engineer focused on developing scalable machine learning s
 
 # Technical Stack
 
-## Programming Languages
+## 1. Programming Languages
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,r,mysql" />
@@ -32,7 +32,7 @@ Data Scientist and AI Engineer focused on developing scalable machine learning s
 
 ---
 
-## Tools and Libraries
+## 2. Tools & Libraries
 
 <p align="left">
   <img 
@@ -59,7 +59,7 @@ Data Scientist and AI Engineer focused on developing scalable machine learning s
 
 ---
 
-## Machine Learning & Deep Learning
+## 3. Machine Learning & Deep Learning
 
 <p align="left">      
   <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,opencv" />
@@ -78,7 +78,7 @@ Data Scientist and AI Engineer focused on developing scalable machine learning s
 
 ---
 
-## Generative AI & LLM Ecosystem
+## 4. Generative AI & LLM Ecosystem
 
 <p align="left">
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
@@ -94,7 +94,7 @@ Data Scientist and AI Engineer focused on developing scalable machine learning s
 
 ---
 
-## MLOps & Deployment
+## 5. MLOps & Deployment
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,gcp" />
@@ -110,7 +110,7 @@ Data Scientist and AI Engineer focused on developing scalable machine learning s
 
 # Featured Projects
 
-## [DataVerse](https://data-verse-jayan.vercel.app/)
+## 1. [DataVerse](https://data-verse-jayan.vercel.app/)
 ### Learning Platform & AI Roadmap Generator
 
 A centralized learning platform serving as an interactive presentation repository, AI-powered career roadmap generator, and autonomous presentation generation engine — built entirely on flat-file storage with no external database.
@@ -128,7 +128,7 @@ A centralized learning platform serving as an interactive presentation repositor
 
 ---
 
-## [AlgoArchitect](https://algoarchitect.onrender.com/)
+## 2. [AlgoArchitect](https://algoarchitect.onrender.com/)
 ### Universal Code Visualizer & AI Learning Engine
 
 Transforms source code into interactive visual explanations and AI-generated learning experiences.
@@ -147,7 +147,7 @@ Transforms source code into interactive visual explanations and AI-generated lea
 
 ---
 
-## [AutoData](https://github.com/JayanGupta/AutoData)
+## 3. [AutoData](https://github.com/JayanGupta/AutoData)
 ### Local-First AI Data Analyst & Interactive Visualization Engine
 
 A self-contained, open-source AI analytics pipeline that lets users upload raw datasets and instantly receive data profiling, dynamic visualizations, automated data cleaning, and natural-language insights directly on their local machine.
