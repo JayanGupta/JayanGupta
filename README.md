@@ -22,6 +22,8 @@ I build **AI applications and developer tools** for exploring data, searching do
 
 ### [DataVerse](https://data-verse-jayan.vercel.app/)
 
+<a href="https://data-verse-jayan.vercel.app/"><img src="assets/projects/dataverse.png" width="100%" alt="Example Data Analyst learning path from SQL basics to a report"></a>
+
 **AI learning platform**
 
 Turn a topic into a learning path or an interactive presentation. Four LangGraph agents handle research, lesson planning, code, and design.
@@ -34,6 +36,8 @@ Turn a topic into a learning path or an interactive presentation. Four LangGraph
 <td width="50%" valign="top">
 
 ### [AlgoArchitect](https://algoarchitect.onrender.com/)
+
+<a href="https://algoarchitect.onrender.com/"><img src="assets/projects/algoarchitect.png" width="100%" alt="Python bubble sort alongside the live array comparison"></a>
 
 **Code visualization**
 
@@ -50,6 +54,8 @@ Explore how a program runs through interactive execution diagrams. A FastAPI bac
 
 ### [AutoData](https://github.com/JayanGupta/AutoData)
 
+<a href="https://github.com/JayanGupta/AutoData"><img src="assets/projects/autodata.png" width="100%" alt="Sales dashboard with four metrics, units by product and revenue by region"></a>
+
 **Local-first data analysis**
 
 Upload a spreadsheet, inspect data quality, and preview cleaning steps before applying them. Save a recipe and replay it on the next file with schema checks and step-by-step undo.
@@ -62,6 +68,8 @@ Upload a spreadsheet, inspect data quality, and preview cleaning steps before ap
 <td width="50%" valign="top">
 
 ### [RAG Engine](https://github.com/JayanGupta/RAG-Engine)
+
+<a href="https://github.com/JayanGupta/RAG-Engine"><img src="assets/projects/rag-engine.png" width="100%" alt="Offline pipeline inspector showing dense, BM25 and fused results"></a>
 
 **Hybrid document search**
 
