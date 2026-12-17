@@ -1,5 +1,9 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-<img width="100%" alt="Jayan Gupta · AI Engineer and Data Scientist" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=200&section=header&text=Jayan%20Gupta&fontSize=56&fontColor=ffffff&fontAlign=50&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Data%20Scientist&descSize=18&descAlign=50&descAlignY=58" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio.png">
+  <img width="100%" alt="Jayan Gupta typing in his Delhi studio at night" src="assets/studio.gif">
+</picture>
+<p align="center"><strong>AI Engineer · Data Scientist</strong></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/jayan-gupta"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
