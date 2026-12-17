@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="20" role="img" aria-label="CatBoost">
+  <rect width="79" height="20" rx="3" fill="#172033"/>
+  <g transform="translate(5 3)" color="#FFE25F" fill="#FFE25F"><path d="M7 4v3H2v4m5-4h5v4M7 7v4" stroke="currentColor" fill="none" stroke-width="1.5"/><circle cx="7" cy="2" r="2"/><circle cx="2" cy="12" r="2"/><circle cx="7" cy="12" r="2"/><circle cx="12" cy="12" r="2"/></g>
+  <text x="24" y="14" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" fill="white">CatBoost</text>
+</svg>

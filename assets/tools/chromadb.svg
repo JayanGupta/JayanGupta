@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="20" role="img" aria-label="ChromaDB">
+  <rect width="89" height="20" rx="3" fill="#172033"/>
+  <g transform="translate(5 3)" color="#FFB95F" fill="#FFB95F"><circle cx="5" cy="6" r="5" fill="#fd685c"/><circle cx="9" cy="6" r="5" fill="#ffcf56"/><circle cx="7" cy="9" r="5" fill="#829cff" opacity=".9"/></g>
+  <text x="24" y="14" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11" fill="white">ChromaDB</text>
+</svg>

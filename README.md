@@ -16,34 +16,6 @@ I build **AI applications and developer tools** for exploring data, searching do
 <tr>
 <td width="50%" valign="top">
 
-### [AutoData](https://github.com/JayanGupta/AutoData)
-
-**Local-first data analysis**
-
-Upload a spreadsheet, inspect data quality, and preview cleaning steps before applying them. Save a recipe and replay it on the next file with schema checks and step-by-step undo.
-
-`Python` · `pandas` · `FastAPI` · `Next.js`
-
-[Source](https://github.com/JayanGupta/AutoData) · [Cleaning engine](https://github.com/JayanGupta/AutoData/tree/main/backend/app/data_engine) · [Tests](https://github.com/JayanGupta/AutoData/tree/main/backend/tests)
-
-</td>
-<td width="50%" valign="top">
-
-### [RAG Engine](https://github.com/JayanGupta/RAG-Engine)
-
-**Hybrid document search**
-
-Find passages by exact terms and semantic similarity. The retrieval pipeline combines BM25 and vector search using reciprocal rank fusion before passing the ranked context to a language model.
-
-`Python` · `NumPy` · `Streamlit` · `OpenAI`
-
-[Source](https://github.com/JayanGupta/RAG-Engine) · [Experiments](https://github.com/JayanGupta/RAG-Engine/tree/main/experiment) · [Tests](https://github.com/JayanGupta/RAG-Engine/tree/main/tests)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [DataVerse](https://data-verse-jayan.vercel.app/)
 
 **AI learning platform**
@@ -69,16 +41,44 @@ Explore how a program runs through interactive execution diagrams. A FastAPI bac
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [AutoData](https://github.com/JayanGupta/AutoData)
+
+**Local-first data analysis**
+
+Upload a spreadsheet, inspect data quality, and preview cleaning steps before applying them. Save a recipe and replay it on the next file with schema checks and step-by-step undo.
+
+`Python` · `pandas` · `FastAPI` · `Next.js`
+
+[Source](https://github.com/JayanGupta/AutoData) · [Cleaning engine](https://github.com/JayanGupta/AutoData/tree/main/backend/app/data_engine) · [Tests](https://github.com/JayanGupta/AutoData/tree/main/backend/tests)
+
+</td>
+<td width="50%" valign="top">
+
+### [RAG Engine](https://github.com/JayanGupta/RAG-Engine)
+
+**Hybrid document search**
+
+Find passages by exact terms and semantic similarity. The retrieval pipeline combines BM25 and vector search using reciprocal rank fusion before passing the ranked context to a language model.
+
+`Python` · `NumPy` · `Streamlit` · `OpenAI`
+
+[Source](https://github.com/JayanGupta/RAG-Engine) · [Experiments](https://github.com/JayanGupta/RAG-Engine/tree/main/experiment) · [Tests](https://github.com/JayanGupta/RAG-Engine/tree/main/tests)
+
+</td>
+</tr>
 </table>
 
 ## Tools I work with
 
 | Area | Technologies |
 | :--- | :--- |
-| Applications | Python, FastAPI, React, Next.js, SQLite |
-| AI and retrieval | LangGraph, LangChain, Hugging Face, FAISS, ChromaDB |
-| Machine learning | scikit-learn, XGBoost, CatBoost, TensorFlow, OpenCV |
-| Data and infrastructure | SQL, pandas, NumPy, Spark, BigQuery, Docker, GitHub Actions |
+| **Applications** | ![Python](https://img.shields.io/badge/Python-172033?style=flat&logo=python&logoColor=76B9F1) ![FastAPI](https://img.shields.io/badge/FastAPI-172033?style=flat&logo=fastapi&logoColor=42D6C3) ![React](https://img.shields.io/badge/React-172033?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-172033?style=flat&logo=nextdotjs&logoColor=FFFFFF) ![SQLite](https://img.shields.io/badge/SQLite-172033?style=flat&logo=sqlite&logoColor=73C7F6) |
+| **AI and retrieval** | ![LangGraph](https://img.shields.io/badge/LangGraph-172033?style=flat&logo=langgraph&logoColor=77E1CA) ![LangChain](https://img.shields.io/badge/LangChain-172033?style=flat&logo=langchain&logoColor=A1DEDB) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-172033?style=flat&logo=huggingface&logoColor=FFD21E) ![FAISS](assets/tools/faiss.svg) ![ChromaDB](assets/tools/chromadb.svg) |
+| **Machine learning** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-172033?style=flat&logo=scikitlearn&logoColor=F7931E) ![XGBoost](assets/tools/xgboost.svg) ![CatBoost](assets/tools/catboost.svg) ![TensorFlow](https://img.shields.io/badge/TensorFlow-172033?style=flat&logo=tensorflow&logoColor=FF8A39) ![OpenCV](https://img.shields.io/badge/OpenCV-172033?style=flat&logo=opencv&logoColor=7BCFFF) |
+| **Data and infrastructure** | ![SQL](assets/tools/sql.svg) ![pandas](https://img.shields.io/badge/pandas-172033?style=flat&logo=pandas&logoColor=D1B8FF) ![NumPy](https://img.shields.io/badge/NumPy-172033?style=flat&logo=numpy&logoColor=68C7FF) ![Spark](https://img.shields.io/badge/Spark-172033?style=flat&logo=apachespark&logoColor=FF935C) ![BigQuery](https://img.shields.io/badge/BigQuery-172033?style=flat&logo=googlebigquery&logoColor=88B6FF) ![Docker](https://img.shields.io/badge/Docker-172033?style=flat&logo=docker&logoColor=54B7FF) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-172033?style=flat&logo=githubactions&logoColor=85BDFF) |
 
 ## Background
 
