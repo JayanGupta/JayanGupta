@@ -172,7 +172,7 @@ A self-contained, open-source AI analytics pipeline that lets users upload raw d
 |---|---|
 | 🥇 Hackathon Winner | Won 15+ national & international hackathons |
 | 🎓 Google Certified | Earned multiple professional certifications in AI & Data Science |
-| 👨🏫 Mentor & Educator | Guided 12,000+ learners in AI, ML & Data Science |
+| 👨🏫 Mentor & Educator | Guided 15,000+ learners in AI, ML & Data Science |
 | 🛡️ DRDO Contributor | Worked on ML systems for CBRN threat detection |
 
 ---
