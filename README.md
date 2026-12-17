@@ -4,8 +4,7 @@
   <img width="100%" alt="Jayan Gupta typing in his Delhi studio at night" src="assets/studio.gif">
 </picture>
 
-<h2 align="center">Hi, I’m Jayan Gupta 👋</h2>
-<p align="center"><strong>Data Scientist &amp; AI Engineer</strong></p>
+<h2 align="left">Hi, I’m Jayan Gupta </h2>
 
 I build **AI applications and developer tools** that let people see how things work. In AlgoArchitect, you can follow a sorting algorithm one comparison at a time. In RAG Engine, you can inspect why a passage ranked highly before it reaches the language model.
 
