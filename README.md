@@ -90,7 +90,6 @@ Find passages by exact terms and semantic similarity. The retrieval pipeline com
 | **Generative AI & agents** | ![OpenAI](assets/tools/openai.svg) ![Gemini](assets/tools/gemini.svg) ![LangChain](assets/tools/langchain.svg) ![LangGraph](assets/tools/langgraph.svg) ![CrewAI](assets/tools/crewai.svg) ![Hugging Face](assets/tools/hugging-face.svg) |
 | **Information retrieval & vector search** | ![FAISS](assets/tools/faiss.svg) ![ChromaDB](assets/tools/chromadb.svg) ![Pinecone](assets/tools/pinecone.svg) ![BM25](assets/tools/bm25.svg) ![Sentence Transformers](assets/tools/sentence-transformers.svg) |
 | **Backend & APIs** | ![FastAPI](assets/tools/fastapi.svg) ![Pydantic](assets/tools/pydantic.svg) ![Uvicorn](assets/tools/uvicorn.svg) ![Streamlit](assets/tools/streamlit.svg) |
-| **Frontend development** | ![React](assets/tools/react.svg) ![Next.js](assets/tools/next.js.svg) ![Tailwind CSS](assets/tools/tailwind-css.svg) ![Framer Motion](assets/tools/framer-motion.svg) |
 | **Databases & data engineering** | ![MySQL](assets/tools/mysql.svg) ![SQLite](assets/tools/sqlite.svg) ![Apache Spark](assets/tools/apache-spark.svg) ![BigQuery](assets/tools/bigquery.svg) |
 | **Data visualization & BI** | ![Power BI](assets/tools/power-bi.svg) ![Tableau](assets/tools/tableau.svg) ![Recharts](assets/tools/recharts.svg) |
 | **Cloud, DevOps & testing** | ![Google Cloud](assets/tools/google-cloud.svg) ![Docker](assets/tools/docker.svg) ![Git](assets/tools/git.svg) ![GitHub Actions](assets/tools/github-actions.svg) ![pytest](assets/tools/pytest.svg) |
