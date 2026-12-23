@@ -6,7 +6,7 @@
 
 <h2 align="left">Hi, I’m Jayan Gupta </h2>
 
-I build **AI applications and developer tools** that let people see how things work. In AlgoArchitect, you can follow a sorting algorithm one comparison at a time. In RAG Engine, you can inspect why a passage ranked highly before it reaches the language model.
+I build **AI applications and developer tools** that let people see how things work.
 
 I work across the stack, from training models and designing retrieval algorithms to building Python APIs and interactive interfaces. Lately, I’ve been exploring how AI agents can turn a topic into a lesson and how to make data cleaning reproducible.
 
