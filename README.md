@@ -8,7 +8,7 @@
 
 I build AI applications and developer tools that make complex information easier to understand and use.
 
-Lately, I developed solutions across **Generative AI, retrieval-augmented generation (RAG), and multi-agent systems**.
+At GeeksforGeeks, I built a retrieval-augmented generation (RAG) system for course recommendations and a Gemini pipeline that turns source code into interactive React lessons.
 
 ## Featured projects
 
@@ -22,7 +22,7 @@ Lately, I developed solutions across **Generative AI, retrieval-augmented genera
 
 **AI learning platform**
 
-Turn a topic into a learning path or an interactive presentation. Four LangGraph agents handle research, lesson planning, code, and design.
+Turn a topic into a learning path or an interactive presentation. Four LangGraph agents handle research, lesson planning, code, and design. DataVerse uses SQLite through Prisma.
 
 `Next.js` · `LangGraph` · `Gemini`
 
@@ -35,7 +35,7 @@ Turn a topic into a learning path or an interactive presentation. Four LangGraph
 
 **Code visualization**
 
-Explore how a program runs through interactive execution diagrams. A FastAPI backend connects the React interface to Gemini for code explanations.
+Explore an illustrative trace of a program through interactive diagrams. A FastAPI backend connects the React interface to Gemini for code explanations.
 
 `FastAPI` · `React` · `Gemini`
 
