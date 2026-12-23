@@ -6,9 +6,9 @@
 
 <h2 align="left">Hi, I’m Jayan Gupta </h2>
 
-I build **AI applications and developer tools** that let people see how things work.
+I build AI applications and developer tools that make complex information easier to understand and use.
 
-I work across the stack, from training models and designing retrieval algorithms to building Python APIs and interactive interfaces. Lately, I’ve been exploring how AI agents can turn a topic into a lesson and how to make data cleaning reproducible.
+Lately, I developed solutions across **Generative AI, retrieval-augmented generation (RAG), and multi-agent systems**.
 
 ## Featured projects
 
