@@ -26,8 +26,6 @@ Turn a topic into a learning path or an interactive presentation. Four LangGraph
 
 `Next.js` · `LangGraph` · `Gemini`
 
-[Live demo →](https://data-verse-jayan.vercel.app/)
-
 </td>
 <td width="50%" valign="top">
 
@@ -40,8 +38,6 @@ Turn a topic into a learning path or an interactive presentation. Four LangGraph
 Explore how a program runs through interactive execution diagrams. A FastAPI backend connects the React interface to Gemini for code explanations.
 
 `FastAPI` · `React` · `Gemini`
-
-[Live demo →](https://algoarchitect.onrender.com/)
 
 </td>
 </tr>
@@ -58,8 +54,6 @@ Upload a spreadsheet, inspect data quality, and preview cleaning steps before ap
 
 `Python` · `pandas` · `FastAPI` · `Next.js`
 
-[Source](https://github.com/JayanGupta/AutoData) · [Cleaning engine](https://github.com/JayanGupta/AutoData/tree/main/backend/app/data_engine) · [Tests](https://github.com/JayanGupta/AutoData/tree/main/backend/tests)
-
 </td>
 <td width="50%" valign="top">
 
@@ -72,8 +66,6 @@ Upload a spreadsheet, inspect data quality, and preview cleaning steps before ap
 Find passages by exact terms and semantic similarity. The retrieval pipeline combines BM25 and vector search using reciprocal rank fusion before passing the ranked context to a language model.
 
 `Python` · `NumPy` · `Streamlit` · `OpenAI`
-
-[Source](https://github.com/JayanGupta/RAG-Engine) · [Experiments](https://github.com/JayanGupta/RAG-Engine/tree/main/experiment) · [Tests](https://github.com/JayanGupta/RAG-Engine/tree/main/tests)
 
 </td>
 </tr>
