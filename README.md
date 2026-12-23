@@ -12,6 +12,8 @@ At GeeksforGeeks, I built a retrieval-augmented generation (RAG) system for cour
 
 ## Featured projects
 
+[Walk through DataVerse and AlgoArchitect with sample inputs and expected results](Walkthroughs.md)
+
 <table>
 <tr>
 <td width="50%" valign="top">
