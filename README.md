@@ -57,15 +57,15 @@ Upload a spreadsheet, inspect data quality, and preview cleaning steps before ap
 </td>
 <td width="50%" valign="top">
 
-### [RAG Engine](https://github.com/JayanGupta/RAG-Engine)
+### [rag-engine](https://github.com/JayanGupta/rag-engine)
 
-<a href="https://github.com/JayanGupta/RAG-Engine"><img src="assets/projects/rag-engine.png" width="100%" alt="RAG Engine question and answer workspace"></a>
+<a href="https://github.com/JayanGupta/rag-engine"><img src="assets/projects/rag-engine-search.svg" width="100%" alt="rag-engine finds the definition of reciprocal_rank_fusion ahead of two imports"></a>
 
-**Hybrid document search**
+**Local search for coding agents**
 
-Find passages by exact terms and semantic similarity. The retrieval pipeline combines BM25 and vector search using reciprocal rank fusion before passing the ranked context to a language model.
+Give Codex and Claude Code the relevant lines from your code and technical docs. Search across files, trace results back to their source and set a token budget for each query.
 
-`Python` · `NumPy` · `Streamlit` · `OpenAI`
+`Python` · `MCP` · `SQLite FTS5` · `FastEmbed`
 
 </td>
 </tr>
