@@ -75,7 +75,7 @@ Give Codex and Claude Code the relevant lines from your code and technical docs.
 
 | Engineering discipline | Technologies |
 | :--- | :--- |
-| **Programming languages** | ![Python](assets/tools/python.svg) ![R](assets/tools/r.svg) ![SQL](assets/tools/sql.svg) ![TypeScript](assets/tools/typescript.svg) |
+| **Programming languages** | ![Python](assets/tools/python.svg) ![R](assets/tools/r.svg) ![SQL](assets/tools/sql.svg)|
 | **Scientific computing & data analysis** | ![NumPy](assets/tools/numpy.svg) ![pandas](assets/tools/pandas.svg) ![SciPy](assets/tools/scipy.svg) ![Excel](assets/tools/excel.svg) |
 | **Machine learning** | ![scikit-learn](assets/tools/scikit-learn.svg) ![XGBoost](assets/tools/xgboost.svg) ![LightGBM](assets/tools/lightgbm.svg) ![CatBoost](assets/tools/catboost.svg) |
 | **Deep learning & computer vision** | ![TensorFlow](assets/tools/tensorflow.svg) ![Keras](assets/tools/keras.svg) ![OpenCV](assets/tools/opencv.svg) |
